@@ -1,6 +1,6 @@
 # banksy-stalwart
 
-Automated container builds of [Stalwart](https://github.com/stalwartlabs/stalwart)
+Automated container builds of AGPL [Stalwart](https://github.com/stalwartlabs/stalwart)
 
 Compiled for single-node deployments with:
 
